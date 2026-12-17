@@ -107,9 +107,9 @@ streamlit run app.py
 - **Synthetic Data Scope:** 40 unique feedback phrases and 92 rows where 4–5 star ratings pair with negative complaint text (`rating_sentiment_mismatch == True`).
 
 
-BUILT BY TEAM ICON:
-Ch. Sandeep	
-K. Aravind Kumar	
-K. Sai Tharun	
-Saathvic Balabadra	
-Kelu Charan Nayak	
+**BUILT BY TEAM ICON**
+1. Ch. Sandeep	
+2. K. Aravind Kumar	
+3. K. Sai Tharun	
+4. Saathvic Balabadra	
+5. Kelu Charan Nayak	
