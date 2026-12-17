@@ -105,3 +105,11 @@ streamlit run app.py
 - **Correlation vs. Causation:** Observational pre/post release comparisons do not control for seasonality, carrier outages, order volume, or channel mix.
 - **Partial Final Month:** `2026-11` ends on November 26 (26 days); daily-rate normalization is used to prevent false drops.
 - **Synthetic Data Scope:** 40 unique feedback phrases and 92 rows where 4–5 star ratings pair with negative complaint text (`rating_sentiment_mismatch == True`).
+
+
+BUILT BY TEAM ICON:
+Ch. Sandeep	
+K. Aravind Kumar	
+K. Sai Tharun	
+Saathvic Balabadra	
+Kelu Charan Nayak	
