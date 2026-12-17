@@ -82,6 +82,8 @@ PYTHONPATH=. python3 -m unittest discover -s tests -v
 # 6. Launch the Streamlit application
 streamlit run app.py
 ```
+<img width="604" height="451" alt="image" src="https://github.com/user-attachments/assets/8a7a8470-6916-47fe-aff4-963e3dd4b2e6" />
+<img width="602" height="461" alt="image" src="https://github.com/user-attachments/assets/e6e82965-0a97-4321-a521-eb7183454761" />
 
 ## Live Hackathon Demo Scenarios
 
