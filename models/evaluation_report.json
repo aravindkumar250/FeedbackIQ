@@ -1,0 +1,297 @@
+{
+  "data_provenance_warning": "Models were trained and evaluated on synthetic demonstration data (40 unique phrases repeated across 1,200 rows). Metrics demonstrate pipeline correctness, not real-world generalization.",
+  "artifacts": {
+    "sentiment_model": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/models/sentiment_model.joblib",
+    "issue_classifier": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/models/issue_classifier.joblib",
+    "theme_model": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/models/theme_model.joblib",
+    "enriched_feedback_csv": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/data/processed/enriched_customer_feedback.csv"
+  },
+  "sentiment_evaluation": {
+    "chronological_split": {
+      "train_rows": 960,
+      "test_rows": 240,
+      "train_end_date": "2026-09-22",
+      "test_start_date": "2026-09-22",
+      "test_phrase_overlap_with_train_pct": 100.0,
+      "accuracy": 0.8875,
+      "macro_f1": 0.6439,
+      "weighted_f1": 0.8351,
+      "per_class_report": {
+        "Negative": {
+          "precision": 0.8720379146919431,
+          "recall": 1.0,
+          "f1-score": 0.9316455696202531,
+          "support": 184.0
+        },
+        "Neutral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 27.0
+        },
+        "Positive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 29.0
+        },
+        "accuracy": 0.8875,
+        "macro avg": {
+          "precision": 0.6240126382306478,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6438818565400845,
+          "support": 240.0
+        },
+        "weighted avg": {
+          "precision": 0.7893957345971565,
+          "recall": 0.8875,
+          "f1-score": 0.8350949367088608,
+          "support": 240.0
+        }
+      }
+    },
+    "phrase_grouped_cv": {
+      "n_splits": 5,
+      "max_train_val_phrase_overlap": 0,
+      "mean_accuracy": 0.7426,
+      "std_accuracy": 0.012,
+      "mean_macro_f1": 0.2841,
+      "std_macro_f1": 0.0026
+    },
+    "limitations_note": "In this synthetic dataset, all 147 Neutral labels occur strictly when rating == 3, causing 19 negative complaint phrases to split between Negative and Neutral. A text-only classifier therefore cannot separate those identical strings without rating, and chronological accuracy reflects repeated phrase templates rather than unseen wording."
+  },
+  "issue_classifier_evaluation": {
+    "chronological_split": {
+      "train_rows": 960,
+      "test_rows": 240,
+      "train_end_date": "2026-09-22",
+      "test_start_date": "2026-09-22",
+      "test_phrase_overlap_with_train_pct": 100.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "per_class_report": {
+        "App Performance": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 39.0
+        },
+        "Customer Support": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 19.0
+        },
+        "Delivery": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "Payment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 16.0
+        },
+        "Pricing & Offers": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 19.0
+        },
+        "Product Quality": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 25.0
+        },
+        "Returns & Refunds": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Search & Discovery": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        }
+      }
+    },
+    "phrase_grouped_cv": {
+      "n_splits": 5,
+      "max_train_val_phrase_overlap": 0,
+      "mean_accuracy": 0.5209,
+      "std_accuracy": 0.1954,
+      "mean_macro_f1": 0.4284,
+      "std_macro_f1": 0.1859
+    },
+    "limitations_note": "The synthetic dataset has only 5 unique phrases per category (40 total) repeated across all 11 months. Chronological accuracy (~1.00) reflects template memorization; phrase-grouped CV holds out unseen templates and gives an honest lower-bound view of generalization until real, diverse customer reviews are added."
+  },
+  "theme_discovery": {
+    "n_clusters": 8,
+    "unique_text_cosine_silhouette": 0.0322,
+    "themes": [
+      {
+        "theme_id": 7,
+        "theme_label": "Theme 8: results, match, filters",
+        "keywords": [
+          "results",
+          "match",
+          "filters",
+          "customer",
+          "support"
+        ],
+        "feedback_count": 353,
+        "unique_phrase_count": 14,
+        "dominant_issue_category": "Customer Support",
+        "sample_feedback": [
+          "The new filters make product discovery easier.",
+          "I am still waiting for a response from customer service."
+        ]
+      },
+      {
+        "theme_id": 6,
+        "theme_label": "Theme 7: refund, received, days",
+        "keywords": [
+          "refund",
+          "received",
+          "days",
+          "received refund",
+          "refund days"
+        ],
+        "feedback_count": 240,
+        "unique_phrase_count": 6,
+        "dominant_issue_category": "Delivery",
+        "sample_feedback": [
+          "The agent was helpful and explained the refund clearly.",
+          "The tracking page has not updated for two days."
+        ]
+      },
+      {
+        "theme_id": 1,
+        "theme_label": "Theme 2: arrived, delivery, order arrived",
+        "keywords": [
+          "arrived",
+          "delivery",
+          "order arrived",
+          "order",
+          "arrived damaged"
+        ],
+        "feedback_count": 225,
+        "unique_phrase_count": 4,
+        "dominant_issue_category": "Delivery",
+        "sample_feedback": [
+          "The delivery partner kept postponing the delivery.",
+          "The item arrived damaged."
+        ]
+      },
+      {
+        "theme_id": 2,
+        "theme_label": "Theme 3: order, app, charged twice",
+        "keywords": [
+          "order",
+          "app",
+          "charged twice",
+          "twice order",
+          "twice"
+        ],
+        "feedback_count": 121,
+        "unique_phrase_count": 4,
+        "dominant_issue_category": "App Performance",
+        "sample_feedback": [
+          "The app freezes when I try to search for products.",
+          "I was charged twice for the same order."
+        ]
+      },
+      {
+        "theme_id": 5,
+        "theme_label": "Theme 6: price, quality, product",
+        "keywords": [
+          "price",
+          "quality",
+          "product",
+          "quality excellent",
+          "excellent price"
+        ],
+        "feedback_count": 83,
+        "unique_phrase_count": 4,
+        "dominant_issue_category": "Product Quality",
+        "sample_feedback": [
+          "The quality is excellent for the price.",
+          "I was charged a different price than advertised."
+        ]
+      },
+      {
+        "theme_id": 3,
+        "theme_label": "Theme 4: checkout, payment, discount disappeared",
+        "keywords": [
+          "checkout",
+          "payment",
+          "discount disappeared",
+          "disappeared checkout",
+          "discount"
+        ],
+        "feedback_count": 67,
+        "unique_phrase_count": 3,
+        "dominant_issue_category": "Payment",
+        "sample_feedback": [
+          "The payment failed even though my bank shows a debit.",
+          "The discount disappeared at checkout."
+        ]
+      },
+      {
+        "theme_id": 0,
+        "theme_label": "Theme 1: return, status changed, status",
+        "keywords": [
+          "return",
+          "status changed",
+          "status",
+          "return status",
+          "changed"
+        ],
+        "feedback_count": 64,
+        "unique_phrase_count": 3,
+        "dominant_issue_category": "Returns & Refunds",
+        "sample_feedback": [
+          "The return pickup was missed twice.",
+          "The return process was simple and quick."
+        ]
+      },
+      {
+        "theme_id": 4,
+        "theme_label": "Theme 5: update, search better, recent",
+        "keywords": [
+          "update",
+          "search better",
+          "recent",
+          "recent update",
+          "better"
+        ],
+        "feedback_count": 47,
+        "unique_phrase_count": 2,
+        "dominant_issue_category": "App Performance",
+        "sample_feedback": [
+          "Pages take too long to load after the update.",
+          "Search is much better after the recent update."
+        ]
+      }
+    ]
+  }
+}

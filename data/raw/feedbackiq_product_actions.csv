@@ -1,0 +1,4 @@
+action_id,action_date,issue_category,action_description,status,notes
+ACT001,2026-04-05,Payment,Payment gateway retry and reconciliation patch,Released,Synthetic scenario: monitor failed-payment complaints after release
+ACT002,2026-07-12,Delivery,Tracking and notification improvements,Released,Synthetic scenario: monitor delivery complaints after release
+ACT003,2026-09-20,App Performance,Performance optimization,Released,Synthetic scenario: monitor crash and latency complaints after release

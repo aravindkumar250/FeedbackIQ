@@ -1,0 +1,4 @@
+release_id,release_date,product_version,change_description,target_issue_category
+REL001,2026-03-31,2.1,Payment gateway retry and transaction reconciliation improvements,Payment
+REL002,2026-07-09,2.2,Order tracking refresh and delivery status notification improvements,Delivery
+REL003,2026-09-17,2.3,App performance optimization and search filter redesign,App Performance

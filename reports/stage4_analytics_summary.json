@@ -1,0 +1,1126 @@
+{
+  "executive_summary": {
+    "total_feedback": 1200,
+    "unique_customers": 248,
+    "date_range": {
+      "start": "2026-01-01",
+      "end": "2026-11-26",
+      "active_days": 321
+    },
+    "average_rating": 2.437,
+    "average_ml_polarity": -0.6074,
+    "sentiment_distribution": {
+      "Negative": {
+        "count": 891,
+        "pct": 74.25
+      },
+      "Neutral": {
+        "count": 147,
+        "pct": 12.25
+      },
+      "Positive": {
+        "count": 162,
+        "pct": 13.5
+      }
+    },
+    "unresolved_backlog": {
+      "count": 650,
+      "pct": 54.17
+    },
+    "rating_sentiment_mismatches": 92,
+    "is_synthetic_dataset": true
+  },
+  "top_complaints": {
+    "total_feedback": 1200,
+    "total_negative": 891,
+    "categories": [
+      {
+        "issue_category": "Delivery",
+        "total_mentions": 339,
+        "negative_count": 264,
+        "share_of_all_negative_pct": 29.63,
+        "negative_rate_within_category_pct": 77.88,
+        "avg_rating": 2.34,
+        "unresolved_negative_count": 132,
+        "unresolved_negative_pct": 50.0,
+        "top_complaint_phrases": [
+          {
+            "text": "The tracking page has not updated for two days.",
+            "count": 63
+          },
+          {
+            "text": "My order arrived later than the promised delivery date.",
+            "count": 57
+          }
+        ]
+      },
+      {
+        "issue_category": "App Performance",
+        "total_mentions": 153,
+        "negative_count": 132,
+        "share_of_all_negative_pct": 14.81,
+        "negative_rate_within_category_pct": 86.27,
+        "avg_rating": 2.33,
+        "unresolved_negative_count": 61,
+        "unresolved_negative_pct": 46.21,
+        "top_complaint_phrases": [
+          {
+            "text": "The latest version is very slow.",
+            "count": 30
+          },
+          {
+            "text": "Pages take too long to load after the update.",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "issue_category": "Payment",
+        "total_mentions": 151,
+        "negative_count": 122,
+        "share_of_all_negative_pct": 13.69,
+        "negative_rate_within_category_pct": 80.79,
+        "avg_rating": 2.38,
+        "unresolved_negative_count": 74,
+        "unresolved_negative_pct": 60.66,
+        "top_complaint_phrases": [
+          {
+            "text": "I was charged twice for the same order.",
+            "count": 32
+          },
+          {
+            "text": "The refund for my failed payment is still pending.",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "issue_category": "Customer Support",
+        "total_mentions": 143,
+        "negative_count": 101,
+        "share_of_all_negative_pct": 11.34,
+        "negative_rate_within_category_pct": 70.63,
+        "avg_rating": 2.51,
+        "unresolved_negative_count": 54,
+        "unresolved_negative_pct": 53.47,
+        "top_complaint_phrases": [
+          {
+            "text": "Customer support has not responded to my ticket.",
+            "count": 28
+          },
+          {
+            "text": "The support team resolved my issue quickly.",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "issue_category": "Pricing & Offers",
+        "total_mentions": 94,
+        "negative_count": 91,
+        "share_of_all_negative_pct": 10.21,
+        "negative_rate_within_category_pct": 96.81,
+        "avg_rating": 1.65,
+        "unresolved_negative_count": 46,
+        "unresolved_negative_pct": 50.55,
+        "top_complaint_phrases": [
+          {
+            "text": "I was charged a different price than advertised.",
+            "count": 24
+          },
+          {
+            "text": "The offers are clear and easy to use.",
+            "count": 21
+          }
+        ]
+      },
+      {
+        "issue_category": "Returns & Refunds",
+        "total_mentions": 99,
+        "negative_count": 64,
+        "share_of_all_negative_pct": 7.18,
+        "negative_rate_within_category_pct": 64.65,
+        "avg_rating": 2.52,
+        "unresolved_negative_count": 37,
+        "unresolved_negative_pct": 57.81,
+        "top_complaint_phrases": [
+          {
+            "text": "The return status has not changed.",
+            "count": 25
+          },
+          {
+            "text": "My refund has not arrived after the return was accepted.",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "issue_category": "Product Quality",
+        "total_mentions": 124,
+        "negative_count": 63,
+        "share_of_all_negative_pct": 7.07,
+        "negative_rate_within_category_pct": 50.81,
+        "avg_rating": 3.06,
+        "unresolved_negative_count": 34,
+        "unresolved_negative_pct": 53.97,
+        "top_complaint_phrases": [
+          {
+            "text": "The item arrived damaged.",
+            "count": 26
+          },
+          {
+            "text": "The item did not match the specifications.",
+            "count": 19
+          }
+        ]
+      },
+      {
+        "issue_category": "Search & Discovery",
+        "total_mentions": 97,
+        "negative_count": 54,
+        "share_of_all_negative_pct": 6.06,
+        "negative_rate_within_category_pct": 55.67,
+        "avg_rating": 2.8,
+        "unresolved_negative_count": 27,
+        "unresolved_negative_pct": 50.0,
+        "top_complaint_phrases": [
+          {
+            "text": "Filters disappear when I go back to the results.",
+            "count": 21
+          },
+          {
+            "text": "Search results do not match what I typed.",
+            "count": 17
+          }
+        ]
+      }
+    ],
+    "top_phrases": [
+      {
+        "feedback_text": "The tracking page has not updated for two days.",
+        "issue_category": "Delivery",
+        "negative_count": 63,
+        "avg_rating": 2.33
+      },
+      {
+        "feedback_text": "My order arrived later than the promised delivery date.",
+        "issue_category": "Delivery",
+        "negative_count": 57,
+        "avg_rating": 2.11
+      },
+      {
+        "feedback_text": "The order arrived five days late.",
+        "issue_category": "Delivery",
+        "negative_count": 53,
+        "avg_rating": 2.3
+      },
+      {
+        "feedback_text": "The delivery partner kept postponing the delivery.",
+        "issue_category": "Delivery",
+        "negative_count": 48,
+        "avg_rating": 1.94
+      },
+      {
+        "feedback_text": "Package was marked delivered but I never received it.",
+        "issue_category": "Delivery",
+        "negative_count": 43,
+        "avg_rating": 2.0
+      },
+      {
+        "feedback_text": "I was charged twice for the same order.",
+        "issue_category": "Payment",
+        "negative_count": 32,
+        "avg_rating": 2.22
+      },
+      {
+        "feedback_text": "The latest version is very slow.",
+        "issue_category": "App Performance",
+        "negative_count": 30,
+        "avg_rating": 2.3
+      },
+      {
+        "feedback_text": "Pages take too long to load after the update.",
+        "issue_category": "App Performance",
+        "negative_count": 28,
+        "avg_rating": 2.21
+      }
+    ]
+  },
+  "source_analysis": {
+    "total_feedback": 1200,
+    "sources": [
+      {
+        "source": "Social Media",
+        "feedback_count": 268,
+        "volume_share_pct": 22.33,
+        "avg_rating": 2.42,
+        "negative_count": 204,
+        "negative_pct": 76.12,
+        "neutral_pct": 10.82,
+        "positive_pct": 13.06,
+        "unresolved_pct": 56.72,
+        "top_negative_category": "Delivery"
+      },
+      {
+        "source": "Email Survey",
+        "feedback_count": 246,
+        "volume_share_pct": 20.5,
+        "avg_rating": 2.38,
+        "negative_count": 183,
+        "negative_pct": 74.39,
+        "neutral_pct": 12.2,
+        "positive_pct": 13.41,
+        "unresolved_pct": 58.13,
+        "top_negative_category": "Delivery"
+      },
+      {
+        "source": "App Store Review",
+        "feedback_count": 239,
+        "volume_share_pct": 19.92,
+        "avg_rating": 2.41,
+        "negative_count": 185,
+        "negative_pct": 77.41,
+        "neutral_pct": 11.72,
+        "positive_pct": 10.88,
+        "unresolved_pct": 47.28,
+        "top_negative_category": "Delivery"
+      },
+      {
+        "source": "Support Ticket",
+        "feedback_count": 229,
+        "volume_share_pct": 19.08,
+        "avg_rating": 2.45,
+        "negative_count": 164,
+        "negative_pct": 71.62,
+        "neutral_pct": 13.97,
+        "positive_pct": 14.41,
+        "unresolved_pct": 56.33,
+        "top_negative_category": "Delivery"
+      },
+      {
+        "source": "Website Feedback",
+        "feedback_count": 218,
+        "volume_share_pct": 18.17,
+        "avg_rating": 2.53,
+        "negative_count": 155,
+        "negative_pct": 71.1,
+        "neutral_pct": 12.84,
+        "positive_pct": 16.06,
+        "unresolved_pct": 51.83,
+        "top_negative_category": "Delivery"
+      }
+    ]
+  },
+  "sentiment_trends": {
+    "freq": "M",
+    "filters": {
+      "issue_category": null,
+      "source": null
+    },
+    "periods": [
+      {
+        "period": "2026-01",
+        "feedback_count": 103,
+        "observed_calendar_days": 31,
+        "active_days": 31,
+        "daily_feedback_rate": 3.323,
+        "negative_count": 78,
+        "negative_daily_rate": 2.516,
+        "negative_pct": 75.73,
+        "neutral_pct": 8.74,
+        "positive_pct": 15.53,
+        "avg_rating": 2.447,
+        "avg_ml_polarity": -0.5747,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-02",
+        "feedback_count": 107,
+        "observed_calendar_days": 28,
+        "active_days": 27,
+        "daily_feedback_rate": 3.821,
+        "negative_count": 83,
+        "negative_daily_rate": 2.964,
+        "negative_pct": 77.57,
+        "neutral_pct": 9.35,
+        "positive_pct": 13.08,
+        "avg_rating": 2.318,
+        "avg_ml_polarity": -0.6178,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-03",
+        "feedback_count": 121,
+        "observed_calendar_days": 31,
+        "active_days": 30,
+        "daily_feedback_rate": 3.903,
+        "negative_count": 92,
+        "negative_daily_rate": 2.968,
+        "negative_pct": 76.03,
+        "neutral_pct": 9.92,
+        "positive_pct": 14.05,
+        "avg_rating": 2.455,
+        "avg_ml_polarity": -0.5908,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-04",
+        "feedback_count": 99,
+        "observed_calendar_days": 30,
+        "active_days": 29,
+        "daily_feedback_rate": 3.3,
+        "negative_count": 82,
+        "negative_daily_rate": 2.733,
+        "negative_pct": 82.83,
+        "neutral_pct": 12.12,
+        "positive_pct": 5.05,
+        "avg_rating": 2.232,
+        "avg_ml_polarity": -0.7464,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-05",
+        "feedback_count": 108,
+        "observed_calendar_days": 31,
+        "active_days": 31,
+        "daily_feedback_rate": 3.484,
+        "negative_count": 71,
+        "negative_daily_rate": 2.29,
+        "negative_pct": 65.74,
+        "neutral_pct": 18.52,
+        "positive_pct": 15.74,
+        "avg_rating": 2.676,
+        "avg_ml_polarity": -0.5661,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-06",
+        "feedback_count": 104,
+        "observed_calendar_days": 30,
+        "active_days": 30,
+        "daily_feedback_rate": 3.467,
+        "negative_count": 77,
+        "negative_daily_rate": 2.567,
+        "negative_pct": 74.04,
+        "neutral_pct": 14.42,
+        "positive_pct": 11.54,
+        "avg_rating": 2.346,
+        "avg_ml_polarity": -0.6387,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-07",
+        "feedback_count": 128,
+        "observed_calendar_days": 31,
+        "active_days": 31,
+        "daily_feedback_rate": 4.129,
+        "negative_count": 88,
+        "negative_daily_rate": 2.839,
+        "negative_pct": 68.75,
+        "neutral_pct": 14.06,
+        "positive_pct": 17.19,
+        "avg_rating": 2.617,
+        "avg_ml_polarity": -0.5497,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-08",
+        "feedback_count": 118,
+        "observed_calendar_days": 31,
+        "active_days": 30,
+        "daily_feedback_rate": 3.806,
+        "negative_count": 82,
+        "negative_daily_rate": 2.645,
+        "negative_pct": 69.49,
+        "neutral_pct": 13.56,
+        "positive_pct": 16.95,
+        "avg_rating": 2.475,
+        "avg_ml_polarity": -0.5565,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-09",
+        "feedback_count": 101,
+        "observed_calendar_days": 30,
+        "active_days": 27,
+        "daily_feedback_rate": 3.367,
+        "negative_count": 76,
+        "negative_daily_rate": 2.533,
+        "negative_pct": 75.25,
+        "neutral_pct": 10.89,
+        "positive_pct": 13.86,
+        "avg_rating": 2.485,
+        "avg_ml_polarity": -0.5945,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-10",
+        "feedback_count": 137,
+        "observed_calendar_days": 31,
+        "active_days": 30,
+        "daily_feedback_rate": 4.419,
+        "negative_count": 105,
+        "negative_daily_rate": 3.387,
+        "negative_pct": 76.64,
+        "neutral_pct": 11.68,
+        "positive_pct": 11.68,
+        "avg_rating": 2.372,
+        "avg_ml_polarity": -0.6435,
+        "is_partial_period": false
+      },
+      {
+        "period": "2026-11",
+        "feedback_count": 74,
+        "observed_calendar_days": 26,
+        "active_days": 25,
+        "daily_feedback_rate": 2.846,
+        "negative_count": 57,
+        "negative_daily_rate": 2.192,
+        "negative_pct": 77.03,
+        "neutral_pct": 10.81,
+        "positive_pct": 12.16,
+        "avg_rating": 2.297,
+        "avg_ml_polarity": -0.6278,
+        "is_partial_period": true
+      }
+    ],
+    "partial_periods": [
+      "2026-11"
+    ],
+    "caveat": "Partial period(s) detected: ['2026-11']. Use daily_feedback_rate or percentage metrics rather than raw counts when comparing partial periods."
+  },
+  "emerging_issues": {
+    "windows": {
+      "baseline_start": "2026-05-31",
+      "baseline_end": "2026-09-27",
+      "baseline_days": 120,
+      "recent_start": "2026-09-28",
+      "recent_end": "2026-11-26",
+      "recent_days": 60
+    },
+    "emerging_issues": [
+      {
+        "issue_category": "Search & Discovery",
+        "baseline_negative_count": 18,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.15,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": 44.44,
+        "baseline_negative_share_pct": 5.75,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": 1.76,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "App Performance",
+        "baseline_negative_count": 48,
+        "recent_negative_count": 33,
+        "baseline_neg_daily_rate": 0.4,
+        "recent_neg_daily_rate": 0.55,
+        "daily_rate_pct_change": 37.5,
+        "baseline_negative_share_pct": 15.34,
+        "recent_negative_share_pct": 19.08,
+        "share_delta_pp": 3.74,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "Delivery",
+        "baseline_negative_count": 93,
+        "recent_negative_count": 63,
+        "baseline_neg_daily_rate": 0.775,
+        "recent_neg_daily_rate": 1.05,
+        "daily_rate_pct_change": 35.48,
+        "baseline_negative_share_pct": 29.71,
+        "recent_negative_share_pct": 36.42,
+        "share_delta_pp": 6.7,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "Returns & Refunds",
+        "baseline_negative_count": 23,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.1917,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": 13.04,
+        "baseline_negative_share_pct": 7.35,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": 0.17,
+        "trend_status": "Emerging / Increasing"
+      }
+    ],
+    "all_categories": [
+      {
+        "issue_category": "Search & Discovery",
+        "baseline_negative_count": 18,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.15,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": 44.44,
+        "baseline_negative_share_pct": 5.75,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": 1.76,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "App Performance",
+        "baseline_negative_count": 48,
+        "recent_negative_count": 33,
+        "baseline_neg_daily_rate": 0.4,
+        "recent_neg_daily_rate": 0.55,
+        "daily_rate_pct_change": 37.5,
+        "baseline_negative_share_pct": 15.34,
+        "recent_negative_share_pct": 19.08,
+        "share_delta_pp": 3.74,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "Delivery",
+        "baseline_negative_count": 93,
+        "recent_negative_count": 63,
+        "baseline_neg_daily_rate": 0.775,
+        "recent_neg_daily_rate": 1.05,
+        "daily_rate_pct_change": 35.48,
+        "baseline_negative_share_pct": 29.71,
+        "recent_negative_share_pct": 36.42,
+        "share_delta_pp": 6.7,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "Returns & Refunds",
+        "baseline_negative_count": 23,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.1917,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": 13.04,
+        "baseline_negative_share_pct": 7.35,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": 0.17,
+        "trend_status": "Emerging / Increasing"
+      },
+      {
+        "issue_category": "Product Quality",
+        "baseline_negative_count": 24,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.2,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": 8.33,
+        "baseline_negative_share_pct": 7.67,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": -0.15,
+        "trend_status": "Stable"
+      },
+      {
+        "issue_category": "Pricing & Offers",
+        "baseline_negative_count": 39,
+        "recent_negative_count": 16,
+        "baseline_neg_daily_rate": 0.325,
+        "recent_neg_daily_rate": 0.2667,
+        "daily_rate_pct_change": -17.95,
+        "baseline_negative_share_pct": 12.46,
+        "recent_negative_share_pct": 9.25,
+        "share_delta_pp": -3.21,
+        "trend_status": "Declining"
+      },
+      {
+        "issue_category": "Customer Support",
+        "baseline_negative_count": 34,
+        "recent_negative_count": 13,
+        "baseline_neg_daily_rate": 0.2833,
+        "recent_neg_daily_rate": 0.2167,
+        "daily_rate_pct_change": -23.53,
+        "baseline_negative_share_pct": 10.86,
+        "recent_negative_share_pct": 7.51,
+        "share_delta_pp": -3.35,
+        "trend_status": "Declining"
+      },
+      {
+        "issue_category": "Payment",
+        "baseline_negative_count": 34,
+        "recent_negative_count": 9,
+        "baseline_neg_daily_rate": 0.2833,
+        "recent_neg_daily_rate": 0.15,
+        "daily_rate_pct_change": -47.06,
+        "baseline_negative_share_pct": 10.86,
+        "recent_negative_share_pct": 5.2,
+        "share_delta_pp": -5.66,
+        "trend_status": "Declining"
+      }
+    ]
+  },
+  "priority_scores": {
+    "weights": {
+      "volume": 0.35,
+      "severity": 0.25,
+      "trend_velocity": 0.25,
+      "backlog": 0.15
+    },
+    "formula": "100 * (0.35*volume + 0.25*severity + 0.25*trend_velocity + 0.15*unresolved_backlog)",
+    "windows": {
+      "baseline_start": "2026-05-31",
+      "baseline_end": "2026-09-27",
+      "baseline_days": 120,
+      "recent_start": "2026-09-28",
+      "recent_end": "2026-11-26",
+      "recent_days": 60
+    },
+    "priorities": [
+      {
+        "issue_category": "Delivery",
+        "priority_score": 74.8,
+        "priority_tier": "P0 - Critical",
+        "negative_count": 264,
+        "total_mentions": 339,
+        "avg_rating": 2.34,
+        "negative_rate_pct": 77.88,
+        "recent_velocity_pct_change": 35.48,
+        "trend_status": "Emerging / Increasing",
+        "unresolved_negative_pct": 50.0,
+        "component_scores": {
+          "volume_norm": 1.0,
+          "severity_norm": 0.722,
+          "velocity_norm": 0.57,
+          "backlog_norm": 0.5
+        },
+        "rank": 1
+      },
+      {
+        "issue_category": "App Performance",
+        "priority_score": 58.15,
+        "priority_tier": "P1 - High",
+        "negative_count": 132,
+        "total_mentions": 153,
+        "avg_rating": 2.33,
+        "negative_rate_pct": 86.27,
+        "recent_velocity_pct_change": 37.5,
+        "trend_status": "Emerging / Increasing",
+        "unresolved_negative_pct": 46.21,
+        "component_scores": {
+          "volume_norm": 0.5,
+          "severity_norm": 0.766,
+          "velocity_norm": 0.583,
+          "backlog_norm": 0.462
+        },
+        "rank": 2
+      },
+      {
+        "issue_category": "Pricing & Offers",
+        "priority_score": 47.56,
+        "priority_tier": "P2 - Medium",
+        "negative_count": 91,
+        "total_mentions": 94,
+        "avg_rating": 1.65,
+        "negative_rate_pct": 96.81,
+        "recent_velocity_pct_change": -17.95,
+        "trend_status": "Declining",
+        "unresolved_negative_pct": 50.55,
+        "component_scores": {
+          "volume_norm": 0.345,
+          "severity_norm": 0.903,
+          "velocity_norm": 0.214,
+          "backlog_norm": 0.505
+        },
+        "rank": 3
+      },
+      {
+        "issue_category": "Search & Discovery",
+        "priority_score": 44.22,
+        "priority_tier": "P2 - Medium",
+        "negative_count": 54,
+        "total_mentions": 97,
+        "avg_rating": 2.8,
+        "negative_rate_pct": 55.67,
+        "recent_velocity_pct_change": 44.44,
+        "trend_status": "Emerging / Increasing",
+        "unresolved_negative_pct": 50.0,
+        "component_scores": {
+          "volume_norm": 0.205,
+          "severity_norm": 0.553,
+          "velocity_norm": 0.63,
+          "backlog_norm": 0.5
+        },
+        "rank": 4
+      },
+      {
+        "issue_category": "Payment",
+        "priority_score": 44.04,
+        "priority_tier": "P2 - Medium",
+        "negative_count": 122,
+        "total_mentions": 151,
+        "avg_rating": 2.38,
+        "negative_rate_pct": 80.79,
+        "recent_velocity_pct_change": -47.06,
+        "trend_status": "Declining",
+        "unresolved_negative_pct": 60.66,
+        "component_scores": {
+          "volume_norm": 0.462,
+          "severity_norm": 0.731,
+          "velocity_norm": 0.02,
+          "backlog_norm": 0.607
+        },
+        "rank": 5
+      },
+      {
+        "issue_category": "Returns & Refunds",
+        "priority_score": 43.51,
+        "priority_tier": "P2 - Medium",
+        "negative_count": 64,
+        "total_mentions": 99,
+        "avg_rating": 2.52,
+        "negative_rate_pct": 64.65,
+        "recent_velocity_pct_change": 13.04,
+        "trend_status": "Emerging / Increasing",
+        "unresolved_negative_pct": 57.81,
+        "component_scores": {
+          "volume_norm": 0.242,
+          "severity_norm": 0.634,
+          "velocity_norm": 0.42,
+          "backlog_norm": 0.578
+        },
+        "rank": 6
+      },
+      {
+        "issue_category": "Customer Support",
+        "priority_score": 42.43,
+        "priority_tier": "P2 - Medium",
+        "negative_count": 101,
+        "total_mentions": 143,
+        "avg_rating": 2.51,
+        "negative_rate_pct": 70.63,
+        "recent_velocity_pct_change": -23.53,
+        "trend_status": "Declining",
+        "unresolved_negative_pct": 53.47,
+        "component_scores": {
+          "volume_norm": 0.383,
+          "severity_norm": 0.664,
+          "velocity_norm": 0.176,
+          "backlog_norm": 0.535
+        },
+        "rank": 7
+      },
+      {
+        "issue_category": "Product Quality",
+        "priority_score": 38.57,
+        "priority_tier": "P3 - Monitor",
+        "negative_count": 63,
+        "total_mentions": 124,
+        "avg_rating": 3.06,
+        "negative_rate_pct": 50.81,
+        "recent_velocity_pct_change": 8.33,
+        "trend_status": "Stable",
+        "unresolved_negative_pct": 53.97,
+        "component_scores": {
+          "volume_norm": 0.239,
+          "severity_norm": 0.496,
+          "velocity_norm": 0.389,
+          "backlog_norm": 0.54
+        },
+        "rank": 8
+      }
+    ]
+  },
+  "release_comparisons": {
+    "comparisons": [
+      {
+        "release_id": "REL001",
+        "product_version": "2.1",
+        "release_date": "2026-03-31",
+        "target_issue_category": "Payment",
+        "change_description": "Payment gateway retry and transaction reconciliation improvements",
+        "related_action": {
+          "action_id": "ACT001",
+          "action_date": "2026-04-05",
+          "action_description": "Payment gateway retry and reconciliation patch",
+          "status": "Released"
+        },
+        "window_days_requested": 60,
+        "before_window": {
+          "start": "2026-01-31",
+          "end": "2026-03-31"
+        },
+        "after_window": {
+          "start": "2026-04-01",
+          "end": "2026-05-30"
+        },
+        "target_category_before": {
+          "count": 38,
+          "calendar_days": 60,
+          "daily_rate": 0.6333,
+          "negative_count": 35,
+          "negative_daily_rate": 0.5833,
+          "negative_pct": 92.11,
+          "avg_rating": 1.921
+        },
+        "target_category_after": {
+          "count": 42,
+          "calendar_days": 60,
+          "daily_rate": 0.7,
+          "negative_count": 32,
+          "negative_daily_rate": 0.5333,
+          "negative_pct": 76.19,
+          "avg_rating": 2.619
+        },
+        "target_deltas": {
+          "negative_daily_rate_pct_change": -8.57,
+          "avg_rating_delta": 0.698
+        },
+        "overall_before": {
+          "count": 232,
+          "calendar_days": 60,
+          "daily_rate": 3.8667,
+          "negative_count": 179,
+          "negative_daily_rate": 2.9833,
+          "negative_pct": 77.16,
+          "avg_rating": 2.366
+        },
+        "overall_after": {
+          "count": 205,
+          "calendar_days": 60,
+          "daily_rate": 3.4167,
+          "negative_count": 152,
+          "negative_daily_rate": 2.5333,
+          "negative_pct": 74.15,
+          "avg_rating": 2.463
+        },
+        "observed_direction": "Minimal change in negative complaint rate post-release"
+      },
+      {
+        "release_id": "REL002",
+        "product_version": "2.2",
+        "release_date": "2026-07-09",
+        "target_issue_category": "Delivery",
+        "change_description": "Order tracking refresh and delivery status notification improvements",
+        "related_action": {
+          "action_id": "ACT002",
+          "action_date": "2026-07-12",
+          "action_description": "Tracking and notification improvements",
+          "status": "Released"
+        },
+        "window_days_requested": 60,
+        "before_window": {
+          "start": "2026-05-11",
+          "end": "2026-07-09"
+        },
+        "after_window": {
+          "start": "2026-07-10",
+          "end": "2026-09-07"
+        },
+        "target_category_before": {
+          "count": 50,
+          "calendar_days": 60,
+          "daily_rate": 0.8333,
+          "negative_count": 33,
+          "negative_daily_rate": 0.55,
+          "negative_pct": 66.0,
+          "avg_rating": 2.54
+        },
+        "target_category_after": {
+          "count": 77,
+          "calendar_days": 60,
+          "daily_rate": 1.2833,
+          "negative_count": 60,
+          "negative_daily_rate": 1.0,
+          "negative_pct": 77.92,
+          "avg_rating": 2.338
+        },
+        "target_deltas": {
+          "negative_daily_rate_pct_change": 81.82,
+          "avg_rating_delta": -0.202
+        },
+        "overall_before": {
+          "count": 206,
+          "calendar_days": 60,
+          "daily_rate": 3.4333,
+          "negative_count": 144,
+          "negative_daily_rate": 2.4,
+          "negative_pct": 69.9,
+          "avg_rating": 2.539
+        },
+        "overall_after": {
+          "count": 242,
+          "calendar_days": 60,
+          "daily_rate": 4.0333,
+          "negative_count": 172,
+          "negative_daily_rate": 2.8667,
+          "negative_pct": 71.07,
+          "avg_rating": 2.521
+        },
+        "observed_direction": "Negative complaint rate increased post-release (correlational)"
+      },
+      {
+        "release_id": "REL003",
+        "product_version": "2.3",
+        "release_date": "2026-09-17",
+        "target_issue_category": "App Performance",
+        "change_description": "App performance optimization and search filter redesign",
+        "related_action": {
+          "action_id": "ACT003",
+          "action_date": "2026-09-20",
+          "action_description": "Performance optimization",
+          "status": "Released"
+        },
+        "window_days_requested": 60,
+        "before_window": {
+          "start": "2026-07-20",
+          "end": "2026-09-17"
+        },
+        "after_window": {
+          "start": "2026-09-18",
+          "end": "2026-11-16"
+        },
+        "target_category_before": {
+          "count": 31,
+          "calendar_days": 60,
+          "daily_rate": 0.5167,
+          "negative_count": 27,
+          "negative_daily_rate": 0.45,
+          "negative_pct": 87.1,
+          "avg_rating": 2.516
+        },
+        "target_category_after": {
+          "count": 34,
+          "calendar_days": 60,
+          "daily_rate": 0.5667,
+          "negative_count": 30,
+          "negative_daily_rate": 0.5,
+          "negative_pct": 88.24,
+          "avg_rating": 2.206
+        },
+        "target_deltas": {
+          "negative_daily_rate_pct_change": 11.11,
+          "avg_rating_delta": -0.31
+        },
+        "overall_before": {
+          "count": 227,
+          "calendar_days": 60,
+          "daily_rate": 3.7833,
+          "negative_count": 162,
+          "negative_daily_rate": 2.7,
+          "negative_pct": 71.37,
+          "avg_rating": 2.533
+        },
+        "overall_after": {
+          "count": 221,
+          "calendar_days": 60,
+          "daily_rate": 3.6833,
+          "negative_count": 170,
+          "negative_daily_rate": 2.8333,
+          "negative_pct": 76.92,
+          "avg_rating": 2.376
+        },
+        "observed_direction": "Negative complaint rate increased post-release (correlational)"
+      }
+    ],
+    "analytical_limitations": [
+      "Observational before-and-after comparisons show temporal correlation only, not causation.",
+      "Confounders such as seasonality, order-volume spikes, channel mix changes, or concurrent operational fixes are not controlled.",
+      "Release windows near the end of the dataset may be shorter than the nominal window_days.",
+      "The supplied dataset is synthetic; treat metrics as a demonstration of analytical methodology, not real-world evidence."
+    ]
+  },
+  "period_comparison_h1_vs_h2": {
+    "period_a": {
+      "start": "2026-01-01",
+      "end": "2026-06-30",
+      "feedback_count": 642,
+      "calendar_days": 181,
+      "daily_feedback_rate": 3.547,
+      "negative_count": 483,
+      "negative_daily_rate": 2.669,
+      "negative_pct": 75.23,
+      "positive_pct": 12.62,
+      "avg_rating": 2.416
+    },
+    "period_b": {
+      "start": "2026-07-01",
+      "end": "2026-11-26",
+      "feedback_count": 558,
+      "calendar_days": 149,
+      "daily_feedback_rate": 3.745,
+      "negative_count": 408,
+      "negative_daily_rate": 2.738,
+      "negative_pct": 73.12,
+      "positive_pct": 14.52,
+      "avg_rating": 2.461
+    },
+    "deltas": {
+      "daily_feedback_rate_pct_change": 5.58,
+      "negative_daily_rate_pct_change": 2.59,
+      "negative_pct_point_change": -2.11,
+      "avg_rating_delta": 0.045
+    },
+    "category_shifts": [
+      {
+        "issue_category": "Delivery",
+        "period_a_negative_count": 121,
+        "period_b_negative_count": 143,
+        "period_a_neg_daily_rate": 0.6685,
+        "period_b_neg_daily_rate": 0.9597,
+        "neg_daily_rate_pct_change": 43.56
+      },
+      {
+        "issue_category": "Search & Discovery",
+        "period_a_negative_count": 25,
+        "period_b_negative_count": 29,
+        "period_a_neg_daily_rate": 0.1381,
+        "period_b_neg_daily_rate": 0.1946,
+        "neg_daily_rate_pct_change": 40.91
+      },
+      {
+        "issue_category": "App Performance",
+        "period_a_negative_count": 63,
+        "period_b_negative_count": 69,
+        "period_a_neg_daily_rate": 0.3481,
+        "period_b_neg_daily_rate": 0.4631,
+        "neg_daily_rate_pct_change": 33.05
+      },
+      {
+        "issue_category": "Returns & Refunds",
+        "period_a_negative_count": 33,
+        "period_b_negative_count": 31,
+        "period_a_neg_daily_rate": 0.1823,
+        "period_b_neg_daily_rate": 0.2081,
+        "neg_daily_rate_pct_change": 14.11
+      },
+      {
+        "issue_category": "Pricing & Offers",
+        "period_a_negative_count": 48,
+        "period_b_negative_count": 43,
+        "period_a_neg_daily_rate": 0.2652,
+        "period_b_neg_daily_rate": 0.2886,
+        "neg_daily_rate_pct_change": 8.82
+      },
+      {
+        "issue_category": "Product Quality",
+        "period_a_negative_count": 38,
+        "period_b_negative_count": 25,
+        "period_a_neg_daily_rate": 0.2099,
+        "period_b_neg_daily_rate": 0.1678,
+        "neg_daily_rate_pct_change": -20.08
+      },
+      {
+        "issue_category": "Customer Support",
+        "period_a_negative_count": 63,
+        "period_b_negative_count": 38,
+        "period_a_neg_daily_rate": 0.3481,
+        "period_b_neg_daily_rate": 0.255,
+        "neg_daily_rate_pct_change": -26.73
+      },
+      {
+        "issue_category": "Payment",
+        "period_a_negative_count": 92,
+        "period_b_negative_count": 30,
+        "period_a_neg_daily_rate": 0.5083,
+        "period_b_neg_daily_rate": 0.2013,
+        "neg_daily_rate_pct_change": -60.39
+      }
+    ]
+  },
+  "exported_charts": {
+    "sentiment_trends.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/sentiment_trends.html",
+    "top_complaints.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/top_complaints.html",
+    "source_breakdown.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/source_breakdown.html",
+    "emerging_issues.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/emerging_issues.html",
+    "priority_scores.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/priority_scores.html",
+    "release_before_after.html": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/reports/charts/release_before_after.html"
+  }
+}

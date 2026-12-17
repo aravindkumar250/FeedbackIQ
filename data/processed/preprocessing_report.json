@@ -1,0 +1,81 @@
+{
+  "raw_dir": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/data/raw",
+  "output_dir": "/working_dir/c_9ad38fd64083df7c/FeedbackIQ/data/processed",
+  "validation": {
+    "feedback": {
+      "dataset_name": "customer_feedback",
+      "row_count": 1200,
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "92 rows have rating >= 4 paired with Negative sentiment_label (flagged via 'rating_sentiment_mismatch', not dropped)."
+      ],
+      "metrics": {
+        "null_counts": {},
+        "blank_text_rows": 0,
+        "exact_duplicate_rows": 0,
+        "duplicate_feedback_ids": 0,
+        "invalid_feedback_dates": 0,
+        "invalid_feedback_timestamps": 0,
+        "date_timestamp_mismatches": 0,
+        "out_of_range_ratings": 0,
+        "rating_sentiment_mismatches": 92,
+        "synthetic_pct": 100.0
+      }
+    },
+    "product_updates": {
+      "dataset_name": "product_updates",
+      "row_count": 3,
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "duplicate_release_ids": 0,
+        "invalid_release_dates": 0
+      }
+    },
+    "product_actions": {
+      "dataset_name": "product_actions",
+      "row_count": 3,
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "duplicate_action_ids": 0,
+        "invalid_action_dates": 0
+      }
+    },
+    "cross_table": {
+      "dataset_name": "cross_table_integrity",
+      "row_count": 1206,
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Feedback versions without a product_updates row (expected for baseline): ['2.0']"
+      ],
+      "metrics": {
+        "orphan_update_categories": [],
+        "orphan_action_categories": [],
+        "feedback_versions_without_release_entry": [
+          "2.0"
+        ]
+      }
+    }
+  },
+  "cleaning_summary": {
+    "feedback": {
+      "initial_rows": 1200,
+      "cleaned_rows": 1200,
+      "quarantined_rows": 0,
+      "exact_duplicates_removed": 0,
+      "duplicate_ids_removed": 0,
+      "out_of_range_ratings_nullified": 0,
+      "rating_sentiment_mismatches_flagged": 92,
+      "date_min": "2026-01-01",
+      "date_max": "2026-11-26",
+      "unique_clean_texts": 40
+    },
+    "product_updates_rows": 3,
+    "product_actions_rows": 3
+  }
+}

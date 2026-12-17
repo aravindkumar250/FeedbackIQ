@@ -1,0 +1,14 @@
+# Secrets & local environment
+.env
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local SQLite database & generated artifacts
+data/feedbackiq.db
+*.db
+.DS_Store
