@@ -1,6 +1,6 @@
 # FeedbackIQ — AI-Powered Customer Feedback Analysis Agent
 
-**Hack with Hyderabad 4.0** | Theme: *AI Agents That Learn Using Hindsight* | Problem Statement: *User Feedback Synthesizer*
+Theme: *AI Agents That Learn Using Hindsight* | Problem Statement: *User Feedback Synthesizer*
 
 FeedbackIQ is an end-to-end, modular customer feedback intelligence platform for e-commerce product teams. It ingests multi-channel feedback, runs leakage-safe NLP/ML models, computes deterministic trend & priority analytics, stores operational records in SQLite, orchestrates tool-calling analysis via **Groq**, and remembers distilled historical insights and product decisions across sessions and restarts using **Hindsight** persistent memory.
 
@@ -85,7 +85,7 @@ streamlit run app.py
 <img width="604" height="451" alt="image" src="https://github.com/user-attachments/assets/8a7a8470-6916-47fe-aff4-963e3dd4b2e6" />
 <img width="602" height="461" alt="image" src="https://github.com/user-attachments/assets/e6e82965-0a97-4321-a521-eb7183454761" />
 
-## Live Hackathon Demo Scenarios
+## Live Demo Scenarios
 
 1. **Executive & Emerging Issues Walkthrough (Tabs 1 & 2):** Show `1,200` total feedback, Delivery at `P0 Critical (74.80)`, the partial-month amber caveat on `2026-11`, and the 4 emerging categories.
 2. **Honest Release Impact Analysis (Tab 3):** Compare `REL001 (Payment)` vs. `REL002 (Delivery, +81.8%)` and highlight the explicit correlation-vs-causation limitation callout.
